@@ -7,7 +7,7 @@ The manufacturer records product creation details on-chain.
 The product moves through different supply chain checkpoints.
 
 
-The ownership of the product can be transferred securely.
+The ownership of the product can be transferred securely. 
 
 
 Buyers can verify the product’s authenticity.
